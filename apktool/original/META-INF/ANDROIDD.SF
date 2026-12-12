@@ -1,0 +1,35 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: gxhDMYu1qI2fYOLpNH8wO3dwt9kFff76FeWJ1QQ5ooU=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: CHB5NSCXFxXE8H/+JCsaLLV7Vm1fDvgrtWtjjnrouXc=
+
+Name: META-INF/xposed/java_init.list
+SHA-256-Digest: R49r2cw//Cy121a/xLQ4zxfSJLrexfOeRzvRSzAhOYU=
+
+Name: META-INF/xposed/module.prop
+SHA-256-Digest: UVvrCsKzbFtt09yjF3KWknx+qNWstewA0Y3K83fT0lQ=
+
+Name: META-INF/xposed/scope.list
+SHA-256-Digest: F83qPsXa4BgMfErQHQj4pQekv/Z/vLsAox0BMZDzq34=
+
+Name: classes.dex
+SHA-256-Digest: tkGpP2cwQ1TDmjBEFvfSCD9JfaK3BUfG0DiylkWs+/4=
+
+Name: res/drawable/$ic_launcher_background__0.xml
+SHA-256-Digest: wxG6TRQiiHnNZ05G7aq/TpPO1W0K1Jda16wbrymoVXY=
+
+Name: res/drawable/ic_launcher_background.xml
+SHA-256-Digest: PNXM1MBgjpCDxNldauwdEQjbGZRyVF/lu9qk7EofIUs=
+
+Name: res/drawable/ic_launcher_foreground.xml
+SHA-256-Digest: cWFTnfDdOhzA6VQ/kxXPZFpqTm/jpXowo8eTTyxmlbY=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA-256-Digest: XOmgenpR01xemO0Mj4wlJDJjgR6NkN+LsMs0nil2wpo=
+
+Name: resources.arsc
+SHA-256-Digest: Dgz88bUoYfSbFk63zRUvOfUGllOjBfTagWReWJWpwIs=
+
